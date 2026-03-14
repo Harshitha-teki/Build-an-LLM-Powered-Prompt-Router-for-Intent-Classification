@@ -1,0 +1,7 @@
+services:
+  router:
+    build: .
+    container_name: prompt-router
+    env_file: .env
+    volumes:
+      - .:/app
